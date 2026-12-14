@@ -19,6 +19,6 @@ Query taking 20 minutes when using CTEs to create common column for joins - crea
 Much faster queries with indexes.</p><p>
 Found negative values when calculating ranges for magnitudes. Negative magnitudes do exist, but negative 9.99 is outlier - eliminated from all calculations using WHERE.
 --
-Hypothesis proven for natural quakes being more common and deeper on average than mining-induced quakes. Also proven to have greater range for depth and magnitude.
+Hypothesis proven for natural quakes being more common and deeper on average than mining-induced quakes. Also proven to have greater range for depth and magnitude.</p><p>
 Hypothesis disproven for natural quakes being more severe on average than mining-induced quakes. Mining-induced quakes are more severe on average than natural quakes.
 --
