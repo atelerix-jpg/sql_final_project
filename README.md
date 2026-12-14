@@ -7,6 +7,9 @@ Use Utah Geological Survey data found at the Utah Geospatial Resource Center to 
 If location data available, compare soil types and faults with earthquake severities</p><p>
 (12/8/2026 note: soil type and fault type tables do not have geospatial location data to link to earthquake tables)
 --
+12/8/2026</p><p>
+Use Google Collab to combine tables into database. Video of process on class syllabus.
+--
 12/10/2026</p><p>
 Goal is to first find what percentage of the state's quakes are mining-induced, then to find average depth and severity of each. This will require a left join and elimination of null values to eliminate mining-induced quakes from the overall earthquake data to filter for natural quakes.</p><p>
 Next step to find range of values for depth and magnitudes for both mining-induced and natural quakes.</p><p>
