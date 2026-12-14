@@ -1,6 +1,6 @@
 # sql_final_project
 Compare natural vs mining-induced quakes in Utah.</p><p>
-Hypothesis - Natural quakes more common and more severe on average than mining-induced quakes. Also deeper than mining-induced quakes. Also predict greater range for depth and magnitude.
+Hypothesis - Natural quakes more common and more severe on average than mining-induced quakes. Also deeper than mining-induced quakes as well as predict greater range for depth and magnitude.
 --
 12/7/2026</p><p>
 Use Utah Geological Survey data found at the Utah Geospatial Resource Center to compare the relative magnitudes and depths of mining-induced and natural earthquakes in Utah.</p><p>
